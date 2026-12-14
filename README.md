@@ -1,7 +1,7 @@
 # OCI Secure Landing Zone
 
 ## Project overview
-2025–2026 concurrent internship; target infrastructure for VMware migration.
+Target cloud infrastructure for VMware migration.
 
 Separate public entry points from private application and database workloads.
 
@@ -26,5 +26,5 @@ Incorrect NSG port placement was corrected. Managed SSH plugin constraints led t
 ## Results and project status
 Network configuration, private SSH and outbound DNS/HTTPS were validated using a test instance. Final migrated application backend and database deployment were not completed.
 
-## Source and attribution
-Internship report, sections 2.8–2.9, 5.5 and 6.1–6.2. This documentation summarizes original project work. Full reports, credentials and sensitive infrastructure identifiers are intentionally excluded.
+## Documentation scope
+This portfolio summarizes project work from technical reports. Original enterprise configurations, source files and environment access are unavailable for publication. No proprietary materials or personal identifiers are included. Reconstructed diagrams are illustrative.
