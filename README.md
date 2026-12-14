@@ -36,3 +36,13 @@ flowchart LR
 - [architecture/README.md](architecture/README.md)
 
 Original enterprise files are not distributed. Examples are illustrative.
+
+
+## Infrastructure as code reference
+
+- [VCN and subnets](examples/terraform/network.tf)
+- [Gateways and routing](examples/terraform/routing.tf)
+- [Tier security groups](examples/terraform/security.tf)
+- [Fresh Ubuntu cloud-init](examples/terraform/cloud-init.yaml)
+
+Run terraform init, terraform fmt -check and terraform validate before reviewing a plan. This is a partial reconstruction: compute, load balancer, Bastion, IAM, DNS/update egress and NSG attachment are not automated. Do not apply as a complete landing zone. No provider validation or cloud deployment has been performed.
