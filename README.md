@@ -2,6 +2,8 @@
 
 **Technology stack:** OCI · VCN · NSG · Bastion
 
+![OCI](https://img.shields.io/badge/OCI-334155?style=flat-square) ![VCN](https://img.shields.io/badge/VCN-334155?style=flat-square) ![NSG](https://img.shields.io/badge/NSG-334155?style=flat-square) ![Bastion](https://img.shields.io/badge/Bastion-334155?style=flat-square)
+
 ## Architecture
 
 ```mermaid
