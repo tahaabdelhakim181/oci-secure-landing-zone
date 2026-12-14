@@ -21,5 +21,7 @@ resource "oci_core_subnet" "private" {
   vcn_id = oci_core_vcn.lab.id
   cidr_block = each.value
   display_name = each.key
+  route_table_id = oci_core_route_table.private.id
+  security_list_ids = [oci_core_security_list.empty.id]
   prohibit_public_ip_on_vnic = true
 }
