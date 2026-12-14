@@ -1,0 +1,6 @@
+*.pem
+*.key
+.env
+*.vmdk
+*.qcow2
+*.tfstate*
