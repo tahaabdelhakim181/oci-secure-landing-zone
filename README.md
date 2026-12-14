@@ -28,11 +28,11 @@ flowchart LR
 - Final migrated backend pending.
 
 ## Documentation
-- [docs/implementation.md](docs/implementation.md)
-- [docs/validation.md](docs/validation.md)
-- [docs/troubleshooting.md](docs/troubleshooting.md)
-- [docs/security.md](docs/security.md)
-- [examples/README.md](examples/README.md)
-- [architecture/README.md](architecture/README.md)
+- [Implementation](docs/implementation.md)
+- [Validation](docs/validation.md)
+- [Troubleshooting](docs/troubleshooting.md)
+- [Security](docs/security.md)
+- [Reference examples](examples/README.md)
+- [Architecture](architecture/README.md)
 
 Original enterprise files are not distributed. Examples are illustrative.
