@@ -1,0 +1,2 @@
+# Include independently developed technical reference files in language statistics.
+examples/terraform/network.tf linguist-documentation=false linguist-vendored=false linguist-generated=false linguist-detectable=true
