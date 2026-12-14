@@ -1,19 +1,30 @@
 # OCI Secure Landing Zone
 
-## Technology scope
-OCI VCN, IAM, NSG, Bastion.
+## Project overview
+2025–2026 concurrent internship; target infrastructure for VMware migration.
 
-## Reference implementation workflow
-Define compartments and least-privilege policies, segment subnets, configure routing and security rules, and validate administrative access.
+Separate public entry points from private application and database workloads.
 
-## Documentation status
-This repository is being assembled as a technical portfolio. The workflow above is a reconstructed reference procedure, not a verified record of execution. Original project materials, software versions, configurations and test results remain to be verified.
+## Logical architecture
 
-## Validation criteria
-- Record environment prerequisites and versions.
-- Document configuration and architecture.
-- Capture functional test evidence and recovery procedures.
-- Record observed results and limitations.
+```mermaid
+flowchart LR
+  Internet --> LoadBalancer --> AppPrivate --> DBPrivate
+  Bastion --> AppPrivate
+  AppPrivate --> NAT
+  AppPrivate --> ServiceGateway
+```
 
-## Security
-Exclude credentials, private keys, confidential infrastructure details and proprietary third-party material.
+*Reconstructed logical diagram based on the project report; not a physical network inventory.*
+
+## Implementation
+A VCN with three subnets, Internet/NAT/Service gateways, route tables, NSGs, Bastion, Load Balancer and Object Storage was configured. Intended traffic: public web 80/443 to load balancer, backend 80, application to PostgreSQL 5432, and controlled SSH 22 via Bastion.
+
+## Troubleshooting and limitations
+Incorrect NSG port placement was corrected. Managed SSH plugin constraints led to Bastion port forwarding; allowlist and key mismatches were resolved.
+
+## Results and project status
+Network configuration, private SSH and outbound DNS/HTTPS were validated using a test instance. Final migrated application backend and database deployment were not completed.
+
+## Source and attribution
+Internship report, sections 2.8–2.9, 5.5 and 6.1–6.2. This documentation summarizes original project work. Full reports, credentials and sensitive infrastructure identifiers are intentionally excluded.
